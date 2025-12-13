@@ -1,6 +1,7 @@
 import pygame
 import board
 import game_view
+"This is a game desinged by coyote in December,2025"
 
 
 class TetrisGame():
